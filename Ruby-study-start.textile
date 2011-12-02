@@ -1,4 +1,0 @@
-# Hello world
-`puts "hello world"`
-
-<pre><code>print('hello')</code></pre>
