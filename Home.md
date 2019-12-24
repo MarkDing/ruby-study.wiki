@@ -2,6 +2,11 @@
 
 [[_TOC_]]
 
+{{{{{{ blue-modern
+    alice->bob: Test
+    bob->alice: Test response
+}}}}}}
+
 ********
 # Welcome
 
