@@ -7,6 +7,17 @@
     bob->alice: Test response
 }}}}}}
 
+~~~~~~~~
+Here comes some code.
+~~~~~~~~
+<<Navigation()>>
+
+```
+def foo
+    puts 'bar'
+end
+```
+
 ********
 # Welcome
 
