@@ -1,33 +1,3 @@
-![](images/home.png)Home | ![](images/zigbee-icon-30x30.png)[Zigbee](Zigbee) | ![](images/bluetooth-icon-30x30.png)[Bluetooth](Bluetooth) | ![](images/z-wave-icon-30x30.png)[ZWave](ZWave) | ![](images/proprietary-icon-grey-30x30.png)[Proprietary](Proprietary) | ![](images/hardware-icon-grey-30x30.png)[Hardware](Hardware) | ![](images/common-icon-30x30.png)[Common](Common)
-
-[[_TOC_]]
-
-<ul>
-  <li>Top level page
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-  </li>
-</ul>
-
-
-{{{{{{ blue-modern
-    alice->bob: Test
-    bob->alice: Test response
-}}}}}}
-
-~~~~~~~~
-Here comes some code.
-~~~~~~~~
-<<Navigation()>>
-
-```
-def foo
-    puts 'bar'
-end
-```
-
 ********
 # Welcome
 
